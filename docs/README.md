@@ -1,0 +1,1 @@
+**6DOF (Six Degrees of Freedom - Altı Serbestlik Derecesi)**, üç boyutlu uzayda katı bir cismin (veya sanal gerçeklikte bir kullanıcının) hareket edebileceği, dönebileceği veya konumlanabileceği tüm olası yönleri ifade eden bir kavramdır.
